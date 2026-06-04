@@ -54,7 +54,7 @@
         @if($description)
             <p>{{ $description }}</p>
         @endif
-        <p>Generated Date: {{ $generatedDate }} | Total Records: {{ count($data) }}</p>
+        <p>{{ $generatedDate }} | Total Records: {{ count($data) }}</p>
     </div>
 
     <table>
